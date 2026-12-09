@@ -156,11 +156,13 @@ h2{font:500 clamp(38px,5.2vw,58px)/1.02 "Cormorant Garamond",Georgia,serif;margi
 .dir p{margin:0;color:var(--muted);font-size:15px;flex:1}
 .dir .go{font-size:14px;font-weight:600;color:var(--accent)}
 
-.why{display:grid;grid-template-columns:minmax(0,300px) minmax(0,560px);gap:clamp(28px,6vw,72px);align-items:center;justify-content:center}
-.why img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 24%}
+.why,.about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,560px);gap:clamp(28px,6vw,72px);justify-content:center}
+.why{align-items:center}
+.why img,.about img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.why img{object-position:50% 24%}
 @media (max-width:700px){
-  .why{grid-template-columns:minmax(0,560px)}
-  .why img{width:min(100%,240px);justify-self:center}
+  .why,.about{grid-template-columns:minmax(0,560px)}
+  .why img,.about .ph{width:min(100%,240px);justify-self:center}
 }
 .facts{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:18px}
 .facts li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
@@ -176,11 +178,9 @@ h2{font:500 clamp(38px,5.2vw,58px)/1.02 "Cormorant Garamond",Georgia,serif;margi
 @keyframes pulse{0%,100%{transform:scale(.92)}50%{transform:scale(1.05)}}
 
 /* ---------- ABOUT ---------- */
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-@media (max-width:900px){.about{grid-template-columns:1fr}}
-.about .ph{position:sticky;top:110px}
+.about .ph{position:sticky;top:110px;align-self:start}
 @media (max-width:900px){.about .ph{position:static}}
-.about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%}
+.about img{object-position:50% 16%}
 .about p{max-width:62ch;margin:0 0 16px}
 .values{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 40px}
 @media (max-width:600px){.values{grid-template-columns:1fr}}
